@@ -1,0 +1,12 @@
+/* Basic styles for CSV practice page */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 2rem;
+	background: #f7f7f7;
+	color: #222;
+}
+header h1 {
+	color: #2a7ae2;
+	margin: 0 0 1rem 0;
+}
+p { line-height: 1.45; }
